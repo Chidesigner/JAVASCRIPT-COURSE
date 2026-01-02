@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exercise 6</title>
+</head>
+
+<body>
+  <script>
+    // let hour = 23;
+    // let name = 'Chidi';
+    // if (hour >= 6 && hour <= 12) {
+    //   hour = `Good morning ${name}`;
+    // } else if (hour >= 13 && hour <= 17) {
+    //   hour = `Good afternoon! ${name}`;
+    // } else {
+    //   hour = `Good night ${name}`;
+    // }
+
+    // console.log(hour);
+
+    let hour = 9;
+    let message = (hour >= 6 && hour <= 12) ? 'Good morning!' : (hour >= 13 && hour <= 17) ? 'Good afternoon!' : 'Good night!';
+
+    console.log(message);
+
+    // let age = 2;
+    // const isHoliday = true;
+
+    // if ((age <= 6 || age >= 65) && !isHoliday) {
+    //   console.log('Discount');
+    // } else { console.log('No Discount') }
+
+    let age = 2;
+    const isHoliday = true;
+
+    let discountMsg = ((age <= 6 || age >= 65) && !isHoliday)
+      ? 'Discount' : 'No Discount';
+
+    console.log(discountMsg);
+
+  </script>
+</body>
+
+</html>

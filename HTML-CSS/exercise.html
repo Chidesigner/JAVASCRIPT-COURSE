@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exercise</title>
+</head>
+<style>
+  body {
+    font-family: arial;
+    padding-bottom: 1000px;
+  }
+
+  .outer {
+    display: flex;
+    flex-direction: row;
+    width: 250px;
+    justify-content: space-between;
+    margin-bottom: 10px;
+  }
+
+  .outer2 {
+    display: flex;
+    flex-direction: row;
+    width: 350px;
+    justify-content: space-between;
+    margin-top: 20px;
+    align-items: center;
+  }
+
+  .badge {
+    background-color: rgb(19, 109, 226);
+    padding: 4px 12px;
+    border-radius: 15px;
+    color: white;
+    font-size: 14px;
+  }
+
+  .general {
+    border: solid #cccc 1px;
+    width: 265px;
+    padding: 10px;
+    border-radius: 10px;
+    margin-bottom: 50px;
+  }
+
+  .pic {
+    width: 50px;
+    object-fit: cover;
+    height: 50px;
+    border-radius: 50%;
+  }
+
+
+  .cat {
+    display: block;
+    color: gray;
+    font-size: 13px;
+  }
+
+  .middle {
+    width: 250px;
+    line-height: 18px;
+    margin-left: 10px;
+    margin-right: 10px;
+  }
+
+  .follow {
+    width: 65px;
+    background-color: rgb(8, 137, 241);
+    padding: 8px 14px;
+    border-radius: 7px;
+    color: white;
+  }
+
+  .general2 {
+    margin-bottom: 50px
+  }
+
+  .outer3 {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    background-color: rgb(108, 12, 187);
+    padding: 10px 10px;
+    align-items: center;
+    margin-bottom: 50px;
+  }
+
+  .left-section {
+    width: 50px;
+    font-weight: bold;
+    color: white;
+  }
+
+  .middle-section {
+    display: flex;
+    flex: 1;
+    justify-content: center;
+  }
+
+  .right-section {
+    width: 70px;
+    color: white;
+    border: solid 1px white;
+    padding: 8px 13px;
+    border-radius: 3px;
+  }
+
+  .search-bar {
+    margin-left: 60px;
+    margin-right: 60px;
+    width: 100%;
+    padding: 7px 15px;
+    border-radius: 50px;
+    border: none;
+    background-color: white;
+
+  }
+</style>
+
+<body>
+  <div class="general">
+    <div class="outer">
+      <div>Home</div>
+      <div class="badge">14</div>
+    </div>
+
+    <div class="outer">
+      <div>Notifications</div>
+      <div class="badge">3</div>
+    </div>
+
+    <div class="outer">
+      <div>Messages</div>
+      <div class="badge">5</div>
+    </div>
+  </div>
+
+  <div class="general2">
+    <div class="outer2">
+      <div>
+        <img src="first-snap.jpg" class="pic">
+      </div>
+      <div class="middle">
+        oliver <span class="cat">the cat</span> <span class="cat">Popular</span>
+      </div>
+      <div class="follow">Follow</div>
+    </div>
+
+    <div class="outer2">
+      <div>
+        <img src="first-snap.jpg" class="pic">
+      </div>
+      <div class="middle">
+        oliver <span class="cat">the cat</span> <span class="cat">Popular</span>
+      </div>
+      <div class="follow">Follow</div>
+    </div>
+
+    <div class="outer2">
+      <div>
+        <img src="first-snap.jpg" class="pic">
+      </div>
+      <div class="middle">
+        oliver <span class="cat">the cat</span> <span class="cat">Popular</span>
+      </div>
+      <div class="follow">Follow</div>
+    </div>
+  </div>
+
+  <div class="outer3">
+    <div class="left-section">Home</div>
+    <div class="middle-section"><input class="search-bar" type="text" placeholder="Search"></div>
+    <div class="right-section">Download</div>
+  </div>
+
+
+  </div>
+</body>
+
+</html>

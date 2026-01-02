@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Twitter Post</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: arial;
+      padding-bottom: 1000px;
+    }
+
+    .pic {
+      width: 50px;
+      object-fit: cover;
+      height: 50px;
+      border-radius: 50%;
+    }
+
+    .outer {
+      display: flex;
+      margin: 10px;
+    }
+
+    .author {
+      font-weight: bold;
+      font-size: 16px;
+      margin-left: 10px;
+      margin-top: 3px;
+    }
+
+    .username {
+      color: #9b9494;
+    }
+
+    .post-write-up {
+      margin: 0;
+      margin-left: 12px;
+      margin-top: 6px;
+      width: 370px;
+      line-height: 21px;
+      font-size: 16px;
+    }
+
+    .link-box {
+      background-color: rgb(187, 183, 183);
+      width: 90px;
+      height: 90px;
+      margin-top: 10px;
+      margin-left: 10px;
+      border-top-left-radius: 15px;
+      border-bottom-left-radius: 15px;
+    }
+
+    .link-box2 {
+      background-color: white;
+      width: 255px;
+      height: 88px;
+      margin-top: 11px;
+      box-shadow: 0px 0px 2px rgba(0, 0, 0, 0.8);
+      border-top-right-radius: 15px;
+      border-bottom-right-radius: 15px;
+      padding-top: 20px;
+      padding-left: 15px;
+      z-index: -1;
+    }
+
+    .box {
+      display: flex;
+    }
+
+    .yt-link {
+      text-decoration: none;
+      color: rgb(99, 97, 97);
+      margin-top: 20px;
+    }
+
+    .link-description {
+      margin: 0;
+      margin-top: 4px;
+      font-size: 15px;
+
+    }
+  </style>
+</head>
+
+<body>
+  <div class="outer">
+    <div><img class="pic" src="first-snap.jpg"></div>
+    <div class="div-right">
+      <div class="author">supersimple.dev <span class="username">@SuperSImpleDev</span></div>
+      <p class="post-write-up">What is backend web development? A complete overview. New video is up!</p>
+      <div class="box">
+        <div class="link-box"></div>
+        <div class="link-box2">
+          <span class="yt-link">youtube.com</span>
+          <p class="link-description">Backend web development - a complete overview (2021)</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+
+</html>

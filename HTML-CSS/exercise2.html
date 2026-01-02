@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lesson 14</title>
+
+  <style>
+    body {
+      height: 3000px;
+      background-color: rgba(190, 181, 181, 0.808);
+      font-family: arial;
+    }
+
+    .right-sidebar {
+      position: fixed;
+      background-color: rgb(43, 138, 6);
+      color: white;
+      right: 0;
+      bottom: 0;
+      top: 0;
+      width: 100px;
+      z-index: -1;
+    }
+
+    .modal-outer {
+      background-color: white;
+      padding: 20px 25px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+      width: 350px;
+    }
+
+    .title {
+      font-size: 20px;
+      font-weight: bold;
+      margin-bottom: 10px;
+
+    }
+
+    .description {
+      font-size: 14px;
+      padding-bottom: 10px;
+
+    }
+
+    .close {
+      padding: 5px 10px;
+      border: 1px solid gray;
+      border-radius: 3px;
+      background-color: white;
+      cursor: pointer;
+    }
+
+    .overlay {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background-color: rgba(184, 180, 180, 0.8);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="right-sidebar">
+    right sidebar
+  </div>
+
+  <div class="overlay">
+    <div class="modal-outer">
+      <div class="title">Modal Title</div>
+      <div class="description">This is a modal</div>
+      <button class="close">Close</button>
+    </div>
+  </div>
+
+</body>
+
+</html>
